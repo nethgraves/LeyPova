@@ -37,7 +37,8 @@ A **Magisk/KernelSU/APatch/FolkPatch** module to **unlock features**, based on T
 - Tell me if u found some.
 
 ## 📝 Notes
-- If u experience lags/signal problem while gaming, turn off Umount Modules by Default on ur root manager.
+- If u experience signal problem while gaming, turn off Umount Modules by Default on ur root manager.
+- If lags during first install, set a wallpaper again to compress the quality. This is because Pova wallpapers are on ultra high quality.
 - If u installed Hybrid Mount as metamodule, use OverlayFS as a mount mode.
 - Report if u found some bug
 - **THIS MODULE IS FREE AND NOT FOR SALE.**
