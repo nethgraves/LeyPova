@@ -1,6 +1,6 @@
 <img width="720" height="720" alt="pova logo bai" src="20261225_231307.png" />
 
-# LeyPova
+# LeyPova for HiOS
 A **Magisk/KernelSU/APatch/FolkPatch** module to **unlock features**, based on Tecno's LJ9 (Pova 7 ultra 5g).
 
 <p align="center">
@@ -40,7 +40,6 @@ A **Magisk/KernelSU/APatch/FolkPatch** module to **unlock features**, based on T
 - If u experience signal problem while gaming, turn off Umount Modules by Default on ur root manager.
 - If lags during first install, set a wallpaper again to compress the quality. This is because Pova wallpapers are on ultra high quality.
 - If u installed Hybrid Mount as metamodule, use OverlayFS as a mount mode.
-- Report if u found some bug
 - **THIS MODULE IS FREE AND NOT FOR SALE.**
 
 ## 💬 Feedback/Report
