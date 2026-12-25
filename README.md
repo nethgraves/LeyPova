@@ -10,6 +10,7 @@ A **Magisk/KernelSU/APatch/FolkPatch** module to **unlock features**, based on T
 </p>
 
 ## ❓ What are the features
+- Spoof CPU As D8350 Ultimate
 - Smart Panel
 - Floating Windows
 - Game Space (high boost)
